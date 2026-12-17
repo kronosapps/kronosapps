@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ToDo· — Privacy Policy &amp; Account Deletion</title>
+  <style>
+    :root {
+      --bg: #333333;
+      --card: #3b3b3b;
+      --ink: #f0f0f0;
+      --muted: #b0b0b0;
+      --accent: #f3701e;
+      --border: #4a4a4a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 20px;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 26px;
+      font-weight: 900;
+      letter-spacing: -0.6px;
+    }
+    .dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 3px;
+      background: var(--accent);
+      display: inline-block;
+    }
+    h1 { font-size: 20px; margin-top: 12px; }
+    h2 { font-size: 16px; margin-top: 24px; color: var(--accent); }
+    p, li { color: var(--muted); font-size: 14px; }
+    strong { color: var(--ink); }
+    a { color: var(--accent); }
+    code {
+      background: #2b2b2b;
+      padding: 2px 6px;
+      border-radius: 4px;
+      color: var(--ink);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="brand">ToDo <span class="dot"></span></div>
+    <h1>ToDo· — Simple weekly focus · Privacy Policy</h1>
+    <p><strong>Developer:</strong> Kronos Apps<br />
+       <strong>App Package:</strong> <code>com.kronos.apps.minimaltodo</code><br />
+       <strong>Last Updated:</strong> December 2026</p>
+
+    <h2>1. Local-First Philosophy &amp; Zero Ads</h2>
+    <p>Minimal ToDo works offline by default. Your tasks, preferences, and recurring rules are stored locally on your device using SQLite and SharedPreferences. Minimal ToDo contains <strong>zero third-party advertisements</strong> and does not sell personal data.</p>
+
+    <h2>2. Optional Cloud Sync (Email OTP)</h2>
+    <p>If you choose to enable Cloud Sync (Pro feature), we collect only your <strong>email address</strong> (via Supabase Authentication) and your encrypted-in-transit task items &amp; recurrence rules so you can sync across your devices. Access is restricted strictly to your user ID via Postgres Row-Level Security.</p>
+
+    <h2>3. Calendar Permission (Optional &amp; Selective)</h2>
+    <p>Minimal ToDo never accesses your calendar automatically. Only if you open <strong>Calendar &rarr; Import &rarr; Phone Calendar</strong> and tap <strong>Load events</strong> does the app request <code>READ_CALENDAR</code> permission to let you preview and selectively import chosen events locally. Importing via <code>.ics</code> file uses the system file picker with zero permissions.</p>
+
+    <h2>4. Notifications &amp; In-App Purchases</h2>
+    <p>Notification permission is requested only when you enable timed reminders, Morning Digest, or Evening Review. Optional Lifetime Pro purchases are processed natively by Google Play Billing / Apple App Store via RevenueCat.</p>
+
+    <h2 id="account-deletion">5. Data &amp; Account Deletion</h2>
+    <p>You can delete your synced cloud data and account at any time:</p>
+    <ul>
+      <li><strong>In-App:</strong> Open <strong>Settings &rarr; Cloud sync &rarr; Delete cloud data &amp; account</strong>. This immediately deletes all synced tasks and recurrence rules from our servers and signs you out.</li>
+      <li><strong>By Email Request:</strong> Email us with the email address associated with your Cloud Sync account and we will remove all associated server records within 7 days.</li>
+    </ul>
+
+    <h2>6. Contact</h2>
+    <p>For privacy questions, support, or deletion requests, contact Kronos Apps at <strong>support@kronosapps.dev</strong>.</p>
+  </main>
+</body>
+</html>
